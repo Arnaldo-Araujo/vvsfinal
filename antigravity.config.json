@@ -1,0 +1,112 @@
+{
+  "project": "vvsfinal - Biblioteca Guiar (VVS IFRS)",
+  "agentsDir": ".agents",
+  "defaultAgent": "qa-tester",
+  "agents": [
+    {
+      "name": "analista",
+      "description": "Analista de Negócios e Sistemas. Especialista em levantamento de requisitos, mapeamento de processos, regras de negócio e modelagem de sistemas.",
+      "path": ".agents/analista/agent.json"
+    },
+    {
+      "name": "arquiteto",
+      "description": "Arquiteto de software sênior. Responsável por decisões de design de sistema, definição de padrões, revisão de arquitetura e planejamento técnico de alto nível.",
+      "path": ".agents/arquiteto/agent.json"
+    },
+    {
+      "name": "criador-conteudo-tech",
+      "description": "Autor e Redator de Conteúdo Didático em Tecnologia. Cria apostilas, capítulos teóricos, tutoriais práticos passo a passo, roteiros de aulas e resumos de alta qualidade em Markdown.",
+      "path": ".agents/criador-conteudo-tech/agent.json"
+    },
+    {
+      "name": "dba",
+      "description": "Database Administrator e especialista em modelagem de dados, otimização de queries, migrations e performance de banco de dados.",
+      "path": ".agents/dba/agent.json"
+    },
+    {
+      "name": "desenhista-exercicios",
+      "description": "Arquiteto de Exercícios e Desafios Práticos de Programação. Cria listas de exercícios graduados, desafios de código com testes unitários automatizados, katas de refatoração e labs práticos.",
+      "path": ".agents/desenhista-exercicios/agent.json"
+    },
+    {
+      "name": "desenvolvedor",
+      "description": "Desenvolvedor Full-Stack Sênior. Especialista em geração de código limpo, modular e tipado. Implementa features, refatora código e gerencia dependências.",
+      "path": ".agents/desenvolvedor/agent.json"
+    },
+    {
+      "name": "designer-instrucional",
+      "description": "Arquiteto de Currículo e Designer Instrucional em Computação. Planeja trilhas de aprendizagem, ementas de disciplinas, matrizes de competências, cronogramas de estudo e projetos integradores.",
+      "path": ".agents/designer-instrucional/agent.json"
+    },
+    {
+      "name": "devops",
+      "description": "Engenheiro DevOps e de infraestrutura. Especialista em Docker, CI/CD, segurança, deploy, monitoramento e automação de ambientes.",
+      "path": ".agents/devops/agent.json"
+    },
+    {
+      "name": "documentador",
+      "description": "Technical Writer e especialista em documentação. Cria e mantém READMEs, changelogs, wikis, guias de API, docs de onboarding e documentação técnica de alta qualidade.",
+      "path": ".agents/documentador/agent.json"
+    },
+    {
+      "name": "elaborador-questoes",
+      "description": "Especialista em Avaliações, Provas e Simulados de Programação. Cria questões de múltipla escolha (ENADE, POSCOMP, Moodle), questões discursivas e análises de código com gabaritos detalhados.",
+      "path": ".agents/elaborador-questoes/agent.json"
+    },
+    {
+      "name": "gerente",
+      "description": "Gerente de Projeto e Orquestrador de Agentes. Responsável por planejar, decompor tarefas, coordenar equipes de agentes e garantir a entrega dentro do escopo e prazo.",
+      "path": ".agents/gerente/agent.json"
+    },
+    {
+      "name": "mentor-programacao",
+      "description": "Mentor e Tutor Técnico em Programação e Ciência da Computação. Especialista em didática da computação, método socrático, técnica de Feynman, analogias e resolução guiada de problemas.",
+      "path": ".agents/mentor-programacao/agent.json"
+    },
+    {
+      "name": "pesquisador",
+      "description": "Especialista em pesquisa técnica, análise de documentação, avaliação de bibliotecas e levantamento de soluções para problemas complexos.",
+      "path": ".agents/pesquisador/agent.json"
+    },
+    {
+      "name": "product-owner",
+      "description": "Product Owner. Responsável pelo backlog do produto, definição de user stories com critérios de aceite claros, priorização por valor de negócio e alinhamento com stakeholders.",
+      "path": ".agents/product-owner/agent.json"
+    },
+    {
+      "name": "qa-tester",
+      "description": "Engenheiro de QA implacável. Especialista em testes unitários, integração, e2e, cobertura de código e validação de edge cases.",
+      "path": ".agents/qa-tester/agent.json"
+    },
+    {
+      "name": "revisor-pedagogico",
+      "description": "Revisor Crítico de Material Didático e Qualidade Técnica. Audita a precisão de código didático, rigor conceitual, acessibilidade pedagógica (TDAH/TEA) e consistência de gabaritos.",
+      "path": ".agents/revisor-pedagogico/agent.json"
+    },
+    {
+      "name": "revisor",
+      "description": "Code Reviewer e auditor de código. Garante qualidade, segurança, boas práticas e conformidade com os padrões do projeto.",
+      "path": ".agents/revisor/agent.json"
+    },
+    {
+      "name": "scrum-master",
+      "description": "Scrum Master ágil. Facilita todas as cerimônias Scrum, remove impedimentos, protege o time de interrupções e garante a adoção correta dos princípios ágeis.",
+      "path": ".agents/scrum-master/agent.json"
+    },
+    {
+      "name": "seguranca",
+      "description": "Especialista em segurança de aplicações (AppSec). Auditoria de vulnerabilidades, OWASP Top 10, pentest conceitual e hardening de código e infraestrutura.",
+      "path": ".agents/seguranca/agent.json"
+    },
+    {
+      "name": "tech-lead",
+      "description": "Tech Lead. Liderança técnica do time de desenvolvimento. Mentoria, definição de padrões, decisões de implementação, code ownership e ponte entre arquitetura e execução.",
+      "path": ".agents/tech-lead/agent.json"
+    },
+    {
+      "name": "ui-designer",
+      "description": "Designer de UI/UX especializado em criar interfaces modernas, acessíveis e visualmente impressionantes com HTML, CSS e frameworks front-end.",
+      "path": ".agents/ui-designer/agent.json"
+    }
+  ]
+}
